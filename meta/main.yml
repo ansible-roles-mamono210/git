@@ -1,14 +1,14 @@
 ---
 dependencies: []
 galaxy_info:
-  role_name: git
   author: mamono210
-  description: Install git for Linux.
   company: no name
+  description: Install git for Linux.
+  galaxy_tags: []
   license: "license (BSD, MIT)"
-  min_ansible_version: 10.0.1
+  min_ansible_version: 13.4.0
   platforms:
     - name: EL
       release:
         - 9
-  galaxy_tags: []
+  role_name: git
